@@ -92,10 +92,10 @@ This will start a PostgreSQL database in a Docker container. The -d flag runs th
 
 To access the PostgreSQL database, you can use any PostgreSQL client with the following connection details:
  - Host: localhost
- - Port: 5432
+ - Port: 5433
  - User: postgres
  - Password: password
- - Database: mydatabase
+ - Database: tdd_database
 
 Please replace User, Password, and Database with the actual username, password, and database name specified in your .env file.
 
@@ -245,10 +245,10 @@ Esto iniciará una base de datos PostgreSQL en un contenedor Docker. La bandera 
 
 Para acceder a la base de datos PostgreSQL, puedes usar cualquier cliente PostgreSQL con los siguientes detalles de conexión:
  - Host: localhost
- - Port: 5432
+ - Port: 5433
  - User: postgres
  - Password: password
- - Database: mydatabase
+ - Database: tdd_database
 
 Por favor, reemplaza User, Password y Database con el usuario, la contraseña y el nombre de la base de datos reales especificados en tu archivo .env.
 
